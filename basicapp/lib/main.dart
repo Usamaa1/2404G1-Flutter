@@ -1,3 +1,4 @@
+import 'package:basicapp/CreateData.dart';
 import 'package:basicapp/SplashScreen.dart';
 import 'package:basicapp/firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -22,7 +23,9 @@ class MyApp extends StatelessWidget {
       // home: Whatsappscreen(),
       // home: LoginScreen(),
       // home: SignupScreen(),
-      home: SplashScreen(),
+      // home: SplashScreen(),
+      home: CreateData(),
+
     );
   } 
 }
