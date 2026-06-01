@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:basicapp/LoginScreen.dart';
 import 'package:basicapp/OnBoardingScreen.dart';
 import 'package:flutter/material.dart';
 

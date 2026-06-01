@@ -18,7 +18,7 @@ class ViewData extends StatelessWidget {
             return Text("Something went wrong!");
           }
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return CircularProgressIndicator();
+            return Center(child: CircularProgressIndicator());
           }
           return ListView.builder(
             itemCount: snapshot.data!.size,

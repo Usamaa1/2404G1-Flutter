@@ -44,6 +44,7 @@ class OnBoardingScreen extends StatelessWidget {
               children: [
                 Icon(pages[i]["icons"], size: 200),
                 SizedBox(height: 20),
+                // Image.asset(""),
 
                 Text(
                   pages[i]["title"],
